@@ -29,7 +29,7 @@
 - **التطبيق:** Kotlin و Jetpack Compose و Hilt و Retrofit و WorkManager
 - **الحسابات:** Firebase
 - **الذكاء:** Python و TensorFlow / Keras
-- **السيرفرات:** FastAPI و SQLite على Railway (كودها مو في هذا المستودع)
+- **السيرفرات:** FastAPI و SQLite على Railway (الروابط تحت)
 
 ## وين كل شي؟
 
@@ -50,6 +50,13 @@
 | `utils/ReportDownloader.kt` | تنزيل التقارير |
 
 والتصاميم والصور والخطوط في `app/src/main/res/`
+
+## سيرفر الذكاء وسيرفر التقارير
+
+| السيرفر | الكود | تجربته من المتصفح |
+|---|---|---|
+| الذكاء (يصنف الألعاب) | [shieldup-ai-v2](https://github.com/shmd2274-stack/shieldup-ai-v2) | [فتح](https://shieldup-ai-v2-production.up.railway.app/docs) |
+| التقارير (يحفظ ويعرض النتائج) | [shieldup-reports-v2](https://github.com/shmd2274-stack/shieldup-reports-v2) | [فتح](https://shieldup-reports-v2-production.up.railway.app/docs) |
 
 ## تحميل التطبيق (APK)
 
