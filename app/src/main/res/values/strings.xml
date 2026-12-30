@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">ShieldUP</string>
+    <string name="welcome">مرحبًا بك في تطبيق</string>
+    <string name="start_now">ابدأ الآن</string>
+    <string name="sign_in">تسجيل الدخول</string>
+    <string name="add_New_account">إنشاء حساب جديد</string>
+    <string name="about_us">من نحن؟</string>
+    <string name="welcome_back">أهلا بعودتك ..</string>
+    <string name="enter">الدخول</string>
+    <string name="email">البريد الإلكتروني</string>
+    <string name="password">كلمة المرور</string>
+    <string name="remember_me">تذكرني</string>
+    <string name="forget_password">هل نسيت كلمة المرور ؟</string>
+    <string name="country_code">كود الدولة</string>
+    <string name="phone">رقم الجوال</string>
+    <string name="child_age">عمر الطفل</string>
+    <string name="confirm_password">تأكيد كلمة المرور</string>
+    <string name="register">تسجيل</string>
+    <string name="phone_number">رقم الجوال</string>
+    <string name="login_with_phone">التسجيل عن طريق رقم الجوال</string>
+    <string name="login_with_email">التسجيل عن طريق البريد الإلكتروني</string>
+    <string name="dont_have_acc">ليس لديك حساب؟</string>
+    <string name="create_acc">إنشاء حساب جديد</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="language">اللغه</string>
+    <string name="personal_profile">الملف الشخصي</string>
+    <string name="customer_support">الدعم الفني</string>
+    <string name="write_your_q_here">اكتب سؤالك هنا ...</string>
+    <string name="classification">التصنيفات</string>
+    <string name="games">الألعاب</string>
+    <string name="permissions">الأذونات</string>
+    <string name="reports_header">التقارير</string>
+    <string name="control_page">لوحة التحكم</string>
+    <string name="accessibility_service_description">يحتاج ShieldUP هذه الصلاحية لمراقبة ومنع فتح التطبيقات المقفلة لحماية طفلك</string>
+</resources>
