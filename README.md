@@ -58,13 +58,61 @@
 | الذكاء (يصنف الألعاب) | [shieldup-ai-v2](https://github.com/shmd2274-stack/shieldup-ai-v2) | [فتح](https://shieldup-ai-v2-production.up.railway.app/docs) |
 | التقارير (يحفظ ويعرض النتائج) | [shieldup-reports-v2](https://github.com/shmd2274-stack/shieldup-reports-v2) | [فتح](https://shieldup-reports-v2-production.up.railway.app/docs) |
 
-## تحميل التطبيق (APK)
+## تحميل التطبيق وتثبيته
 
-التطبيق جاهز وموجود هنا: **[ShieldUp.apk](https://github.com/shmd2274-stack/ShieldUp/raw/main/ShieldUp.apk)**
+**رابط التحميل:** [ShieldUp.apk](https://github.com/shmd2274-stack/ShieldUp/raw/main/ShieldUp.apk)
 
-1. افتح الرابط من جوال أندرويد (7.0 أو أحدث) ونزل الملف.
-2. افتحه، واسمح بالتثبيت من هذا المصدر إذا طلب.
-3. ثبت التطبيق، وفعّل الصلاحيات اللي يطلبها.
+### على جوال أندرويد (7.0 أو أحدث)
+
+1. افتح رابط التحميل من الجوال.
+2. افتح الملف بعد ما ينزل.
+3. إذا طلع تنبيه "مصادر غير معروفة": اضغط **الإعدادات**، وفعّل **السماح من هذا المصدر**، وارجع.
+4. اضغط **تثبيت**. إذا طلع تنبيه من Play Protect: **مزيد من التفاصيل** ثم **التثبيت على أي حال**.
+5. افتح التطبيق.
+
+### على اللابتوب (ويندوز أو ماك)
+
+ملف APK ما يشتغل على اللابتوب لحاله، تحتاج برنامج يشغل أندرويد.
+
+**الطريقة الأسهل، BlueStacks:**
+
+1. حمّله من [bluestacks.com](https://www.bluestacks.com) وثبته.
+2. نزل ملف `ShieldUp.apk` من الرابط فوق.
+3. اسحب الملف على شاشة BlueStacks، وافتح التطبيق.
+
+قد لا تشتغل بعض الصلاحيات على BlueStacks، وإذا صار كذا استخدم الطريقة الثانية.
+
+**الطريقة الثانية، محاكي Android Studio:**
+
+1. ثبت Android Studio، وسو جهاز من **Device Manager** وشغله.
+2. اسحب ملف `ShieldUp.apk` على شاشة المحاكي.
+
+أو من الـ Terminal في ويندوز (والمحاكي شغال):
+
+```powershell
+$adb="$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe"
+& $adb install -r "$HOME\Downloads\ShieldUp.apk"
+& $adb shell monkey -p com.example.shieldup 1
+```
+
+وفي ماك:
+
+```bash
+~/Library/Android/sdk/platform-tools/adb install -r ~/Downloads/ShieldUp.apk
+~/Library/Android/sdk/platform-tools/adb shell monkey -p com.example.shieldup 1
+```
+
+## الصلاحيات بعد التثبيت
+
+التطبيق يحتاج صلاحيتين مهمة، وإذا طلبها وافق عليها:
+
+1. **الوصول لبيانات الاستخدام** (Usage access): من الإعدادات اختر ShieldUp وفعّله. بدونها ما يقدر يحلل الألعاب.
+2. **إمكانية الوصول** (Accessibility): اختر ShieldUp وفعّله. هذي اللي تخليه يحظر الألعاب.
+
+**إذا طلع "إعداد مقيد" (أندرويد 13 وأحدث):**
+افتح **الإعدادات** ثم **التطبيقات** ثم **ShieldUp**، اضغط **⋮** فوق، واختر **السماح بالإعدادات المقيدة**، وبعدها ارجع فعّل الصلاحية.
+
+ولازم يكون الجهاز متصل بالإنترنت عشان التحليل والتقارير.
 
 ## تشغيل الكود
 
